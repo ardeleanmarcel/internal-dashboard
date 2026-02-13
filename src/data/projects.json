@@ -1,0 +1,101 @@
+[
+  {
+    "id": "proj-001",
+    "name": "E-Commerce Platform Redesign",
+    "client": "Meridian Retail Group",
+    "status": "Active",
+    "startDate": "2025-06-01",
+    "endDate": "2026-03-31",
+    "budget": 245000,
+    "description": "Complete overhaul of the customer-facing storefront, including new product catalog, checkout flow, and mobile-first responsive design."
+  },
+  {
+    "id": "proj-002",
+    "name": "Internal HR Portal",
+    "client": "Nexova Corp",
+    "status": "Completed",
+    "startDate": "2024-09-15",
+    "endDate": "2025-04-30",
+    "budget": 120000,
+    "description": "Self-service portal for employee onboarding, leave management, and payroll inquiries."
+  },
+  {
+    "id": "proj-003",
+    "name": "Real-Time Fleet Tracking and Analytics Dashboard for Logistics Operations",
+    "client": "TransGlobal Shipping & Freight Solutions International",
+    "status": "Active",
+    "startDate": "2025-10-01",
+    "endDate": "2026-08-15",
+    "budget": 380000,
+    "description": "GPS-based vehicle tracking with route optimization, fuel consumption analytics, and driver performance scoring."
+  },
+  {
+    "id": "proj-004",
+    "name": "Patient Records Migration",
+    "client": "CareFirst Health",
+    "status": "On Hold",
+    "startDate": "2025-03-01",
+    "endDate": "2025-12-31",
+    "budget": 95000
+  },
+  {
+    "id": "proj-005",
+    "name": "Mobile Banking App",
+    "client": "Summit Financial",
+    "status": "Active",
+    "startDate": "2025-07-15",
+    "endDate": "2026-06-30",
+    "budget": 520000,
+    "description": "Native iOS and Android banking application with biometric auth, real-time transactions, and budget tracking."
+  },
+  {
+    "id": "proj-006",
+    "name": "Warehouse Inventory System",
+    "client": "BrightGoods Distribution",
+    "status": "Completed",
+    "startDate": "2024-11-01",
+    "endDate": "2025-07-15",
+    "budget": 175000,
+    "description": "Barcode-based inventory management with real-time stock levels, automated reorder alerts, and warehouse zone mapping."
+  },
+  {
+    "id": "proj-007",
+    "name": "Marketing Campaign Automation Platform with Advanced Segmentation and Multi-Channel Delivery",
+    "client": "Vivid Media Labs",
+    "status": "On Hold",
+    "startDate": "2025-08-01",
+    "endDate": "2026-02-28",
+    "budget": 210000,
+    "description": ""
+  },
+  {
+    "id": "proj-008",
+    "name": "Supplier Onboarding Portal",
+    "client": "AgriLink Co-op",
+    "status": "Completed",
+    "startDate": "2024-06-15",
+    "endDate": "2025-01-31",
+    "budget": 68000,
+    "description": "Streamlined supplier registration, document verification, and compliance tracking for agricultural supply chain partners."
+  },
+  {
+    "id": "proj-009",
+    "name": "AI Chatbot Integration",
+    "client": "TelcoServe",
+    "status": "Active",
+    "startDate": "2025-11-01",
+    "endDate": "2026-05-15",
+    "budget": 155000,
+    "description": "Customer support chatbot powered by LLM, handling billing inquiries, service troubleshooting, and appointment scheduling."
+  },
+  {
+    "id": "proj-010",
+    "name": "Compliance Reporting Dashboard",
+    "client": "Finreg Advisory",
+    "status": "On Hold",
+    "startDate": "2025-09-01",
+    "endDate": "2026-04-30",
+    "budget": 130000,
+    "description": "Regulatory compliance tracking with automated report generation, audit trail logging, and deadline notifications."
+  }
+]
